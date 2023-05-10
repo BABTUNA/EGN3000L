@@ -1,0 +1,5 @@
+model,weighted_loss,augmentation,val_accuracy,macro_f1
+custom_cnn,false,true,0.710,0.662
+resnet18_frozen,false,true,0.840,0.802
+resnet18_finetuned,false,true,0.880,0.846
+resnet18_finetuned,true,true,0.884,0.871
